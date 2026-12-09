@@ -1,0 +1,4 @@
+const imagens=['imagens/jardim.jpg','imagens/esportes.jpg','imagens/biblioteca.jpg','imagens/ciencias.jpg','imagens/artes.jpg'];
+let indice=0;const imagem=document.querySelector('#imagem-carrossel');const contador=document.querySelector('#contador');
+function mostrarImagem(n){indice=(n+imagens.length)%imagens.length;imagem.src=imagens[indice];contador.textContent=`${indice+1} / ${imagens.length}`;}
+document.querySelector('#anterior').addEventListener('click',()=>mostrarImagem(indice-1));document.querySelector('#proxima').addEventListener('click',()=>mostrarImagem(indice+1));setInterval(()=>mostrarImagem(indice+1),3000);
