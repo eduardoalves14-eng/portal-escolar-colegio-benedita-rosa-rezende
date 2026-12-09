@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Escolar — Colégio Benedita Rosa Rezende</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+<body data-cor="verde">
+  <header class="cabecalho">
+    <button class="easter-egg" aria-label="Surpresa"><i class="fa-solid">#</i></button>
+    <h1>Colégio Benedita Rosa Rezende</h1>
+    <nav aria-label="Navegação principal">
+      <a href="#carrossel">Carrossel</a><a href="#desafios">Desafios</a><a href="#galeria">Galeria</a>
+    </nav>
+  </header>
+  <main class="conteudo">
+    <section id="carrossel" class="carrossel" aria-label="Carrossel de imagens">
+      <img id="imagem-carrossel" src="imagens/jardim.jpg" alt="Jardim do colégio" />
+      <div class="controles"><button id="anterior" aria-label="Imagem anterior">‹</button><span id="contador">1 / 5</span><button id="proxima" aria-label="Próxima imagem">›</button></div>
+    </section>
+    <section id="desafios" class="cards">
+      <article class="cartao"><div class="frente"><i class="fa-solid fa-lightbulb"></i><h2>Desafio 1</h2></div><div class="verso">Observe o pátio e encontre três formas de cuidar melhor da natureza.</div></article>
+      <article class="cartao"><div class="frente"><i class="fa-solid fa-book-open"></i><h2>Desafio 2</h2></div><div class="verso">Escolha um livro e conte a um colega a ideia mais interessante que descobriu.</div></article>
+      <article class="cartao"><div class="frente"><i class="fa-solid fa-users"></i><h2>Desafio 3</h2></div><div class="verso">Crie com sua turma uma solução simples para melhorar a escola.</div></article>
+    </section>
+    <section id="galeria" class="galeria"><h2>Galeria</h2><div class="grade-galeria"><img src="imagens/esportes.jpg" alt="Quadra esportiva" /><img src="imagens/biblioteca.jpg" alt="Biblioteca" /><img src="imagens/ciencias.jpg" alt="Laboratório de ciências" /><img src="imagens/artes.jpg" alt="Ateliê de artes" /><img src="imagens/informatica.jpg" alt="Sala de informática" /></div></section>
+  </main>
+  <footer><div class="redes"><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></div><p>Aprender, criar e transformar.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
